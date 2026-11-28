@@ -282,3 +282,10 @@ input:focus-visible, .btn:focus-visible, a:focus-visible, button:focus-visible {
 .hero-logo img { width: min(88%, 520px); height: auto; margin: 0 auto; }
 .club-pill { color: var(--plum); background: var(--white); border-color: var(--white); margin-top: 0.4rem; }
 .footer-logo { width: 160px; height: auto; margin: 0 auto 1rem; }
+
+.usually { font-family: var(--varsity); color: var(--white); margin-top: 0.3rem; font-size: 0.95rem; text-transform: uppercase; letter-spacing: 0.08em; }
+.usually s { opacity: 0.85; }
+.eyebrow s { opacity: 0.6; margin-left: 0.3em; }
+.beauty { background: var(--coral); color: var(--white); }
+.beauty h2 { color: var(--white); text-shadow: 3px 3px 0 var(--plum); }
+.beauty .eyebrow { color: var(--white); }
