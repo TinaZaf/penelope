@@ -141,7 +141,7 @@ section { padding: 3.5rem 0; }
 .hero .tagline {
   font-family: var(--varsity);
   text-transform: uppercase;
-  font-size: clamp(1.05rem, 4.6vw, 1.6rem);
+  font-size: clamp(1.6rem, 7vw, 2.8rem);
   line-height: 1.35;
   max-width: 22ch;
   margin: 1.4rem auto 2rem;
