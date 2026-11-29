@@ -164,7 +164,7 @@ section { padding: 3.5rem 0; }
 .patch strong { display: block; font-size: 1.9rem; font-weight: 400; color: var(--coral); }
 
 .page-hero { background: var(--plum); color: var(--white); text-align: center; padding: 3rem 0; }
-.page-hero p { max-width: 36ch; margin: 0 auto; color: var(--coral-soft); }
+.page-hero p { max-width: 46ch; margin: 0 auto; color: var(--coral-soft); }
 .page-hero h1 { color: var(--white); text-shadow: 3px 3px 0 var(--coral); }
 
 /* ---------- Perk / card grids ---------- */
@@ -289,3 +289,12 @@ input:focus-visible, .btn:focus-visible, a:focus-visible, button:focus-visible {
 .beauty { background: var(--coral); color: var(--white); }
 .beauty h2 { color: var(--white); text-shadow: 3px 3px 0 var(--plum); }
 .beauty .eyebrow { color: var(--white); }
+
+/* Desktop header: name and menu on one row */
+@media (min-width: 760px) {
+  .site-header {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 0 max(var(--gutter), calc((100% - 1080px) / 2 + var(--gutter)));
+  }
+  .site-header .wrap { width: auto; max-width: none; margin: 0; padding: 0; }
+}
