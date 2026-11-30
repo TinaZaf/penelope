@@ -2,13 +2,14 @@
    EDIT THESE SETTINGS
    ------------------------------------------------------------
    SQUARE_LINKS       – the Square subscription sign-up link for each club.
+                        (Founders Club is by application: send accepted
+                        members their Square link directly.)
    WAITLIST_ENDPOINT  – where waitlist / free recipe emails are sent. Free option:
                         create a form at https://formspree.io and paste
                         its endpoint (looks like https://formspree.io/f/abcdwxyz).
    ============================================================ */
 const SQUARE_LINKS = {
   social:   "https://square.link/REPLACE-WITH-SOCIAL-CLUB-LINK",
-  business: "https://square.link/REPLACE-WITH-BUSINESS-CLUB-LINK",
   recipe:   "https://square.link/REPLACE-WITH-RECIPE-CLUB-LINK",
 };
 const WAITLIST_ENDPOINT = "https://formspree.io/f/REPLACE-ME";
@@ -58,6 +59,7 @@ document.querySelectorAll("[data-year]").forEach((el) => (el.textContent = new D
 document.querySelectorAll(".signup-form").forEach((form) => {
   const status = form.querySelector(".form-status");
   const isRecipe = form.classList.contains("recipe-form");
+  const custom = form.dataset.success;
   form.addEventListener("submit", async (e) => {
     e.preventDefault();
     if (form.querySelector('[name="_gotcha"]').value) return; // bot trap
@@ -76,7 +78,7 @@ document.querySelectorAll(".signup-form").forEach((form) => {
       });
       if (!res.ok) throw new Error();
       form.reset();
-      status.textContent = isRecipe
+      status.textContent = custom ? custom : isRecipe
         ? "Done! Your recipe is on its way ☕"
         : "You're on the list, babe. We'll be in touch ☀️";
     } catch {
