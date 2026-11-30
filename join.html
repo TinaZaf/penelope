@@ -41,17 +41,28 @@
 
     <section>
       <div class="wrap join-box">
-        <span class="eyebrow">Tier 1 · $39/month <s>$49</s></span>
         <h2>Ready? Let's go.</h2>
-        <p>Founding members pay just <strong>$39/month</strong> (usually $49). Sign up securely through Square.</p>
-        <p style="margin-top:1.5rem"><a class="btn btn-block" data-square-link href="#">Join the Summer Club</a></p>
+        <p>Pick your club. Sign up securely through Square.</p>
+
+        <div class="join-option">
+          <span class="eyebrow">Tier 1 · Sydney</span>
+          <p><strong>$39/month</strong> <s>$49</s> founding price. $3 coffee, $6 coffee cloud, $5 scrolls, free work space.</p>
+          <a class="btn btn-block" data-square-link href="#">Join the Summer Club</a>
+        </div>
+
+        <div class="join-option">
+          <span class="eyebrow">Global · Digital</span>
+          <p><strong>$9/month</strong>, anywhere in the world. Monthly cold foam recipes and how-to videos.</p>
+          <a class="btn btn-block btn-plum" data-square-global href="#">Join Global</a>
+        </div>
 
         <div class="divider">or</div>
 
         <div id="waitlist">
           <h2>Join the waitlist</h2>
           <p>Not quite ready, or spots full? Leave your email and we'll let you know first.</p>
-          <form id="waitlist-form">
+          <form id="waitlist-form" class="signup-form">
+            <input type="hidden" name="list" value="Waitlist">
             <div class="form-row">
               <label for="wl-name">First name</label>
               <input id="wl-name" name="name" type="text" autocomplete="given-name">

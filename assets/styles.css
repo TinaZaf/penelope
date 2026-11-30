@@ -298,3 +298,31 @@ input:focus-visible, .btn:focus-visible, a:focus-visible, button:focus-visible {
   }
   .site-header .wrap { width: auto; max-width: none; margin: 0; padding: 0; }
 }
+
+/* ---------- Two tiers ---------- */
+.tiers { display: grid; gap: 2.5rem; }
+@media (min-width: 900px) {
+  .tiers { grid-template-columns: 1fr 1fr; align-items: start; gap: 2rem; }
+  .tiers .tier { max-width: none; margin: 0; }
+}
+.tier-global { box-shadow: 8px 8px 0 var(--coral); }
+.tier-global .tier-head { background: var(--plum); }
+.tier-global .tier-price { color: var(--coral); }
+
+.two-ways { text-align: left; margin-top: 1.2rem; }
+.two-ways > div { border: 2px solid var(--coral); border-radius: var(--radius); padding: 1.2rem 1.4rem; }
+.two-ways h3 { color: var(--white); }
+.two-ways p { margin: 0; color: var(--coral-soft); }
+
+.join-option { border: 3px solid var(--plum); border-radius: var(--radius); padding: 1.4rem; margin-top: 1.4rem; background: var(--white); }
+.join-option p { margin: 0 0 1rem; }
+
+/* ---------- Free recipe sign-up ---------- */
+.recipe { background: var(--white); }
+.recipe-form { max-width: 520px; margin: 1.5rem auto 0.5rem; }
+.inline-form { display: flex; flex-direction: column; gap: 0.75rem; }
+@media (min-width: 560px) {
+  .inline-form { flex-direction: row; }
+  .inline-form input[type="email"] { flex: 1; }
+}
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
