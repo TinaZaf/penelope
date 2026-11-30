@@ -1,28 +1,44 @@
 /* ============================================================
    EDIT THESE SETTINGS
    ------------------------------------------------------------
-   SQUARE_SIGNUP_URL  – Square sign-up link for Tier 1 (Sydney).
-   SQUARE_GLOBAL_URL  – Square sign-up link for Global (digital).
-   WAITLIST_ENDPOINT  – where waitlist emails are sent. Free option:
+   SQUARE_LINKS       – the Square subscription sign-up link for each club.
+   WAITLIST_ENDPOINT  – where waitlist / free recipe emails are sent. Free option:
                         create a form at https://formspree.io and paste
                         its endpoint (looks like https://formspree.io/f/abcdwxyz).
    ============================================================ */
-const SQUARE_SIGNUP_URL = "https://square.link/REPLACE-WITH-YOUR-LINK";
-const SQUARE_GLOBAL_URL = "https://square.link/REPLACE-WITH-GLOBAL-LINK";
+const SQUARE_LINKS = {
+  social:   "https://square.link/REPLACE-WITH-SOCIAL-CLUB-LINK",
+  business: "https://square.link/REPLACE-WITH-BUSINESS-CLUB-LINK",
+  recipe:   "https://square.link/REPLACE-WITH-RECIPE-CLUB-LINK",
+};
 const WAITLIST_ENDPOINT = "https://formspree.io/f/REPLACE-ME";
 
-// Point every "Join the Summer Club" button at Square
-document.querySelectorAll("[data-square-link]").forEach((a) => {
-  a.href = SQUARE_SIGNUP_URL;
+// Point every Join button at the right Square plan
+document.querySelectorAll("[data-square]").forEach((a) => {
+  const url = SQUARE_LINKS[a.dataset.square];
+  if (!url) return;
+  a.href = url;
   a.target = "_blank";
   a.rel = "noopener";
 });
 
-document.querySelectorAll("[data-square-global]").forEach((a) => {
-  a.href = SQUARE_GLOBAL_URL;
-  a.target = "_blank";
-  a.rel = "noopener";
-});
+// Membership page: on phones, show one club at a time
+const switcher = document.querySelector(".tier-switch");
+if (switcher) {
+  document.documentElement.classList.add("has-tier-switch");
+  const show = (name) => {
+    switcher.querySelectorAll("button").forEach((b) =>
+      b.setAttribute("aria-selected", String(b.dataset.tier === name)));
+    document.querySelectorAll(".tiers-3 .tier").forEach((t) =>
+      t.classList.toggle("is-active", t.id === "tier-" + name));
+  };
+  switcher.addEventListener("click", (e) => {
+    const b = e.target.closest("button[data-tier]");
+    if (b) show(b.dataset.tier);
+  });
+  const fromHash = location.hash.replace("#tier-", "");
+  show(["social", "business", "recipe"].includes(fromHash) ? fromHash : "social");
+}
 
 // Mobile nav toggle
 const toggle = document.querySelector(".nav-toggle");

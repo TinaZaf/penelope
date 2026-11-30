@@ -10,8 +10,8 @@ Plain HTML/CSS/JS — no build step.
 - `join.html` — Square sign-up button + waitlist form
 
 ## Before going live
-1. **Square links** — open `assets/main.js` and set `SQUARE_SIGNUP_URL` (Tier 1, Sydney) and
-   `SQUARE_GLOBAL_URL` (Global digital tier) to your two Square subscription plan links.
+1. **Square links** — open `assets/main.js` and fill in `SQUARE_LINKS` with the Square
+   subscription link for each club: Social ($39), Business ($149) and Recipe ($9).
 2. **Sign-up forms** — create a free form at https://formspree.io, then paste its endpoint into
    `WAITLIST_ENDPOINT` in `assets/main.js`. Both the waitlist (Join page) and the free cold foam
    recipe sign-up (Home page) post there; the `list` field shows which one each person used.

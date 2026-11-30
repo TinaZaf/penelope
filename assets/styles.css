@@ -305,9 +305,6 @@ input:focus-visible, .btn:focus-visible, a:focus-visible, button:focus-visible {
   .tiers { grid-template-columns: 1fr 1fr; align-items: start; gap: 2rem; }
   .tiers .tier { max-width: none; margin: 0; }
 }
-.tier-global { box-shadow: 8px 8px 0 var(--coral); }
-.tier-global .tier-head { background: var(--plum); }
-.tier-global .tier-price { color: var(--coral); }
 
 .two-ways { text-align: left; margin-top: 1.2rem; }
 .two-ways > div { border: 2px solid var(--coral); border-radius: var(--radius); padding: 1.2rem 1.4rem; }
@@ -326,3 +323,57 @@ input:focus-visible, .btn:focus-visible, a:focus-visible, button:focus-visible {
   .inline-form input[type="email"] { flex: 1; }
 }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* ---------- Three clubs ---------- */
+.tier-head { position: relative; }
+.popular {
+  display: table; margin: -0.6rem auto 0.7rem;
+  background: var(--white); color: var(--plum);
+  font-weight: 700; font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase;
+  padding: 0.3em 0.9em; border-radius: 999px;
+}
+.tier-business { background: var(--plum); color: var(--white); border-color: var(--plum); box-shadow: 8px 8px 0 var(--coral); }
+.tier-business .tier-head { background: var(--plum-deep); }
+.tier-business .tier-price { color: var(--coral); }
+.tier-business li { border-bottom-color: rgba(255,255,255,0.18); }
+.tier-business .fine { color: var(--coral-soft); }
+.sydney-extras {
+  margin: 0.4rem 1.4rem 0; padding: 0.9rem 1rem;
+  border: 2px dashed var(--coral); border-radius: 14px;
+  font-size: 0.92rem; color: var(--coral-soft);
+}
+.sydney-extras strong { display: block; color: var(--white); }
+.tier-recipe { box-shadow: 8px 8px 0 var(--coral); }
+.tier-recipe .tier-head { background: var(--coral-soft); color: var(--plum); }
+.tier-recipe .tier-head .eyebrow { color: var(--plum); }
+.tier-recipe .tier-price { color: var(--coral); }
+.tier-recipe .usually { color: var(--plum); }
+
+/* Phone: switcher shows one club at a time (only when JS is running) */
+.tier-switch { display: none; }
+.has-tier-switch .tier-switch {
+  display: flex; gap: 4px; padding: 4px; margin: 0 auto 1.6rem; max-width: 420px;
+  background: var(--white); border: 3px solid var(--plum); border-radius: 999px;
+}
+.tier-switch button {
+  flex: 1; font: inherit; font-family: var(--varsity); text-transform: uppercase; font-size: 0.85rem;
+  padding: 0.7rem 0.4rem; border: 0; border-radius: 999px; background: none; color: var(--plum); cursor: pointer;
+}
+.tier-switch button[aria-selected="true"] { background: var(--plum); color: var(--white); }
+.has-tier-switch .tiers-3 .tier { display: none; }
+.has-tier-switch .tiers-3 .tier.is-active { display: block; }
+
+@media (max-width: 999px) {
+  .tiers-3 { grid-template-columns: 1fr; }
+  .tiers-3 .tier { max-width: 560px; margin: 0 auto; }
+}
+@media (min-width: 1000px) {
+  .has-tier-switch .tier-switch { display: none; }
+  .has-tier-switch .tiers-3 .tier { display: block; }
+  .tiers-3 { grid-template-columns: repeat(3, 1fr); gap: 1.6rem; }
+  .tiers-3 .tier { max-width: none; margin: 0; }
+  .tiers-3 .tier-business { transform: translateY(-12px); }
+}
+.join-business { background: var(--plum); color: var(--white); }
+.join-business .eyebrow { color: var(--white); }
+@media (min-width: 900px) { .two-ways.grid-3 { grid-template-columns: repeat(3, 1fr); } }
