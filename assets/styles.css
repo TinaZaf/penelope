@@ -413,3 +413,19 @@ input:focus-visible, .btn:focus-visible, a:focus-visible, button:focus-visible {
 }
 .tier-business .fine a { color: var(--white); }
 textarea { resize: vertical; font-family: inherit; }
+
+/* Recipe Club + Beans upgrade */
+.beans-addon {
+  margin: 0 1.4rem 1.6rem; padding: 1.3rem;
+  background: var(--plum); color: var(--white);
+  border-radius: var(--radius); text-align: center;
+}
+.beans-addon h3 { color: var(--white); margin: 0.6rem 0 0.2rem; }
+.beans-addon .tier-price { color: var(--coral); font-size: 2.4rem; }
+.beans-addon p { margin: 0.6rem 0 1rem; color: var(--coral-soft); }
+.beans-addon .fine { margin: 0.6rem 0 0; }
+.beans-addon .tag {
+  display: inline-block; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.1em;
+  text-transform: uppercase; color: var(--white); background: var(--coral);
+  padding: 0.2em 0.7em; border-radius: 999px;
+}

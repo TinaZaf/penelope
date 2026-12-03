@@ -11,6 +11,7 @@
 const SQUARE_LINKS = {
   social:   "https://square.link/REPLACE-WITH-SOCIAL-CLUB-LINK",
   recipe:   "https://square.link/REPLACE-WITH-RECIPE-CLUB-LINK",
+  beans:    "https://square.link/REPLACE-WITH-RECIPE-PLUS-BEANS-LINK",
 };
 const WAITLIST_ENDPOINT = "https://formspree.io/f/REPLACE-ME";
 

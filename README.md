@@ -12,7 +12,7 @@ Plain HTML/CSS/JS — no build step.
 
 ## Before going live
 1. **Square links** — open `assets/main.js` and fill in `SQUARE_LINKS` with the Square
-   subscription link for Social ($39) and Recipe ($9). Founders Club ($249) is by
+   subscription link for Social ($39), Recipe ($9) and Recipe + Beans ($39). Founders Club ($249) is by
    application on `founders.html`: send accepted members their Square link directly.
 2. **Sign-up forms** — create a free form at https://formspree.io, then paste its endpoint into
    `WAITLIST_ENDPOINT` in `assets/main.js`. Both the waitlist (Join page) and the free cold foam
