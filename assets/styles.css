@@ -432,3 +432,8 @@ textarea { resize: vertical; font-family: inherit; }
 
 @media (min-width: 640px) { .benefit-wide { grid-column: 1 / -1; } }
 select { appearance: none; background-image: linear-gradient(45deg, transparent 50%, var(--plum) 50%), linear-gradient(135deg, var(--plum) 50%, transparent 50%); background-position: calc(100% - 22px) 50%, calc(100% - 16px) 50%; background-size: 6px 6px; background-repeat: no-repeat; }
+
+/* Highlighted perk: full width on bigger screens */
+.perk-feature { background: var(--plum); color: var(--white); }
+.perk-feature h3 { color: var(--white); }
+@media (min-width: 640px) { .perk-feature { grid-column: 1 / -1; } }
