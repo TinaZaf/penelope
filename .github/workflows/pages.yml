@@ -27,7 +27,7 @@ jobs:
       - name: Collect site files
         run: |
           mkdir _site
-          cp index.html membership.html venues.html join.html .nojekyll _site/
+          cp index.html membership.html story.html venues.html join.html .nojekyll _site/
           cp -r assets _site/
       - uses: actions/upload-pages-artifact@v3
         with:
