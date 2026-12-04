@@ -18,7 +18,7 @@ const WAITLIST_ENDPOINT = "https://formspree.io/f/xzegpagy";
 // FOUNDING SPOTS COUNTER (home page)
 // Change SPOTS_TAKEN to the number of founding members who have signed up.
 const SPOTS_TOTAL = 50;
-const SPOTS_TAKEN = 1;
+const SPOTS_TAKEN = 8;
 
 // Founding spots counter
 (function () {
