@@ -9,7 +9,7 @@
                         its endpoint (looks like https://formspree.io/f/abcdwxyz).
    ============================================================ */
 const SQUARE_LINKS = {
-  social:   "https://square.link/REPLACE-WITH-SOCIAL-CLUB-LINK",
+  social:   "https://checkout.square.site/merchant/MLEHAQ35EVVGC/checkout/YQUORTHQHQFIEVFCZKCFMBVR",
   recipe:   "https://square.link/REPLACE-WITH-RECIPE-CLUB-LINK",
   beans:    "https://square.link/REPLACE-WITH-RECIPE-PLUS-BEANS-LINK",
 };
