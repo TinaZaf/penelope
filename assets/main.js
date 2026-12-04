@@ -12,7 +12,6 @@ const SQUARE_LINKS = {
   social:   "https://checkout.square.site/merchant/MLEHAQ35EVVGC/checkout/YQUORTHQHQFIEVFCZKCFMBVR",
   recipe:   "https://square.link/REPLACE-WITH-RECIPE-CLUB-LINK",
   beans:    "https://square.link/REPLACE-WITH-RECIPE-PLUS-BEANS-LINK",
-  workspace:"https://square.link/REPLACE-WITH-SOCIAL-PLUS-WORKSPACE-LINK", // $49/month plan
 };
 const WAITLIST_ENDPOINT = "https://formspree.io/f/xzegpagy";
 
@@ -48,10 +47,7 @@ const SPOTS_TAKEN = 0;
 // Point every Join button at the right Square plan
 document.querySelectorAll("[data-square]").forEach((a) => {
   const url = SQUARE_LINKS[a.dataset.square];
-  if (!url || url.includes("REPLACE")) {
-    if (a.hasAttribute("data-hide-until-linked")) a.hidden = true;
-    return;
-  }
+  if (!url) return;
   a.href = url;
   a.target = "_blank";
   a.rel = "noopener";
