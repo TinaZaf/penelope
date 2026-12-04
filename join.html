@@ -57,8 +57,9 @@
         <div id="waitlist">
           <h2>Get first access</h2>
           <p>Recipe Club, Business Club and Beauty Club are coming soon. Leave your email and we'll let you know first.</p>
-          <form id="waitlist-form" class="signup-form">
-            <input type="hidden" name="list" value="Waitlist">
+          <form id="waitlist-form" class="signup-form" action="https://formspree.io/f/xzegpagy" method="POST">
+            <input type="hidden" name="_subject" value="New first-access sign-up">
+            <input type="hidden" name="list" value="First access">
             <div class="form-row">
               <label for="wl-name">First name</label>
               <input id="wl-name" name="name" type="text" autocomplete="given-name">

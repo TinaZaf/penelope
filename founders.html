@@ -152,8 +152,9 @@
         <span class="eyebrow">Application</span>
         <h2>Apply for membership</h2>
         <p>Membership is by application only. We review every one personally.</p>
-        <form class="signup-form apply-form" data-success="Application received. We'll be in touch soon ✨">
+        <form class="signup-form apply-form" action="https://formspree.io/f/xzegpagy" method="POST" data-success="Application received. We'll be in touch soon ✨">
           <input type="hidden" name="list" value="Founders Club application">
+          <input type="hidden" name="_subject" value="New Founders Club application">
           <div class="form-row">
             <label for="ap-name">Your name</label>
             <input id="ap-name" name="name" type="text" autocomplete="name" required>

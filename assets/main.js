@@ -13,7 +13,7 @@ const SQUARE_LINKS = {
   recipe:   "https://square.link/REPLACE-WITH-RECIPE-CLUB-LINK",
   beans:    "https://square.link/REPLACE-WITH-RECIPE-PLUS-BEANS-LINK",
 };
-const WAITLIST_ENDPOINT = "https://formspree.io/f/REPLACE-ME";
+const WAITLIST_ENDPOINT = "https://formspree.io/f/xzegpagy";
 
 // Point every Join button at the right Square plan
 document.querySelectorAll("[data-square]").forEach((a) => {
@@ -55,7 +55,7 @@ if (toggle && nav) {
 // Footer year
 document.querySelectorAll("[data-year]").forEach((el) => (el.textContent = new Date().getFullYear()));
 
-// Sign-up forms (waitlist + free recipe). Both post to the same Formspree form;
+// Sign-up forms (first access, free recipe, applications). All post to one Formspree form;
 // the hidden "list" field shows which one someone filled in.
 document.querySelectorAll(".signup-form").forEach((form) => {
   const status = form.querySelector(".form-status");
@@ -77,10 +77,19 @@ document.querySelectorAll(".signup-form").forEach((form) => {
         headers: { Accept: "application/json" },
         body: new FormData(form),
       });
-      if (!res.ok) throw new Error();
+      if (!res.ok) {
+        // Show Formspree's own message when it gives one (e.g. an invalid email)
+        let msg = "Something went wrong. Please try again.";
+        try {
+          const data = await res.json();
+          if (data.errors && data.errors.length) msg = data.errors.map((er) => er.message).join(" ");
+        } catch {}
+        status.textContent = msg;
+        return;
+      }
       form.reset();
       status.textContent = custom ? custom : isRecipe
-        ? "Done! Your recipe is on its way ☕"
+        ? "Thanks! We'll email you a Penelope cold foam recipe soon ☕"
         : "You're on the list, babe. We'll be in touch ☀️";
     } catch {
       status.textContent = "Something went wrong. Please try again.";
