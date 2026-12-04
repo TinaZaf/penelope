@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Join | Penelope Summer Club</title>
+  <meta name="description" content="Join Penelope Summer Club or get on the waitlist.">
+  <meta name="theme-color" content="#62435C">
+  <meta property="og:title" content="Join | Penelope Summer Club">
+  <meta property="og:description" content="Join Penelope Summer Club or get on the waitlist.">
+  <link rel="icon" type="image/png" href="assets/apple-touch-icon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <meta property="og:image" content="assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Graduate&family=DM+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav-bar">
+      <a class="logo" href="index.html">Penelope Summer Club<small>by Penelope Bakery &amp; Roastery</small></a>
+      <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="site-nav"><span></span></button>
+    </div>
+    <nav class="site-nav wrap" id="site-nav">
+      <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="membership.html">Membership</a></li>
+          <li><a href="venues.html">Our Venues</a></li>
+          <li><a href="join.html" aria-current="page">Join</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section class="page-hero">
+      <div class="wrap">
+        <h1>Join</h1>
+        <p>Your main character era starts here.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap join-box">
+        <h2>Ready? Let's go.</h2>
+        <p>The Social Club is open now. Sign up securely through Square.</p>
+
+        <div class="join-option">
+          <span class="eyebrow">Social Club · Sydney</span>
+          <p><strong>$39/month</strong> <s>$49</s> founding price. $3 coffee, $6 coffee cloud, $5 scrolls, a free fortnightly scroll delivered to your door before it launches, and free work space.</p>
+          <a class="btn btn-block" data-square="social" href="#">Join the Social Club</a>
+        </div>
+
+
+
+        <div class="divider">or</div>
+
+        <div id="waitlist">
+          <h2>Get first access</h2>
+          <p>Recipe Club, Business Club and Beauty Club are coming soon. Leave your email and we'll let you know first.</p>
+          <form id="waitlist-form" class="signup-form" action="https://formspree.io/f/xzegpagy" method="POST">
+            <input type="hidden" name="_subject" value="New first-access sign-up">
+            <input type="hidden" name="list" value="First access">
+            <div class="form-row">
+              <label for="wl-name">First name</label>
+              <input id="wl-name" name="name" type="text" autocomplete="given-name">
+              <label for="wl-interest">I'm interested in</label>
+              <select id="wl-interest" name="interest">
+                <option>Recipe Club</option>
+                <option>Recipe Club + Beans</option>
+                <option>Business Club</option>
+                <option>Beauty Club (Penelope Summer Beauty)</option>
+                <option>Social Club (not ready yet)</option>
+              </select>
+              <label for="wl-email">Email</label>
+              <input id="wl-email" name="email" type="email" autocomplete="email" required placeholder="you@email.com">
+              <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+              <button class="btn btn-plum btn-block" type="submit">Get first access</button>
+            </div>
+            <p class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <img class="footer-logo" src="assets/logo-white.png" alt="Penelope Summer" width="715" height="249">
+      <nav><a href="index.html">Home</a><a href="membership.html">Membership</a><a href="venues.html">Venues</a><a href="join.html">Join</a></nav>
+      <p>&copy; <span data-year></span> Penelope Bakery &amp; Roastery · Sydney</p>
+    </div>
+  </footer>
+  <script src="assets/main.js"></script>
+</body>
+</html>
