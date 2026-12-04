@@ -535,3 +535,10 @@ details.value > summary span { margin-left: auto; white-space: nowrap; }
 
 .after-checkout { margin-top: 0.9rem; background: var(--coral-soft); border-radius: 12px; padding: 0.6rem 0.8rem; font-size: 0.85rem; line-height: 1.4; text-align: left; }
 .after-checkout strong { color: var(--plum); }
+
+.btn-addon { display: flex; justify-content: space-between; align-items: center; margin-top: 0.6rem; border: 2px solid var(--plum); color: var(--plum); text-decoration: none; font-weight: 700; font-size: 0.9rem; padding: 0.6rem 1.2rem; border-radius: 999px; }
+.btn-addon:hover { background: var(--coral-soft); }
+[hidden] { display: none !important; }
+.spots.is-open .spots-bar { display: none; }
+.spots.is-open .spots-head { margin-bottom: 0.4rem; }
+.spots-head > span { white-space: nowrap; }
