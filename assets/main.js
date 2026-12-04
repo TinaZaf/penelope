@@ -15,6 +15,32 @@ const SQUARE_LINKS = {
 };
 const WAITLIST_ENDPOINT = "https://formspree.io/f/xzegpagy";
 
+// FOUNDING SPOTS COUNTER (home page)
+// Change SPOTS_TAKEN to the number of founding members who have signed up.
+const SPOTS_TOTAL = 50;
+const SPOTS_TAKEN = 0;
+
+// Founding spots counter
+(function () {
+  const box = document.querySelector("[data-spots]");
+  if (!box) return;
+  const taken = Math.min(Math.max(SPOTS_TAKEN, 0), SPOTS_TOTAL);
+  const left = SPOTS_TOTAL - taken;
+  box.querySelector("[data-spots-left]").textContent = left;
+  box.querySelector("[data-spots-fill]").style.width = Math.max(taken / SPOTS_TOTAL * 100, 3) + "%";
+  box.querySelector(".spots-bar").setAttribute("aria-valuenow", taken);
+  const note = box.querySelector("[data-spots-note]");
+  const btn = document.querySelector("[data-spots-btn]");
+  if (left === 0) {
+    box.classList.add("is-full");
+    box.querySelector(".spots-head").innerHTML = "<span class=\"spots-live\">Founding spots</span><span><strong>Sold out</strong></span>";
+    note.textContent = "All 50 founding spots are taken. Get on the list for the second drop.";
+    if (btn) { btn.removeAttribute("data-square"); btn.href = "join.html#waitlist"; btn.textContent = "Join the waitlist"; }
+  } else if (left <= 10) {
+    note.textContent = "Only " + left + " founding " + (left === 1 ? "spot" : "spots") + " left at $39/month. Then sign-ups close until the second drop.";
+  }
+})();
+
 // Point every Join button at the right Square plan
 document.querySelectorAll("[data-square]").forEach((a) => {
   const url = SQUARE_LINKS[a.dataset.square];
