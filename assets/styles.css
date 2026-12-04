@@ -520,3 +520,15 @@ select { appearance: none; background-image: linear-gradient(45deg, transparent 
 .value .value-cols td { font-family: var(--varsity); font-weight: 400; font-size: 0.66rem; letter-spacing: 0.06em; text-transform: uppercase; opacity: 0.75; border-bottom: 2px solid var(--coral-soft); }
 .value .value-net td { border-bottom: 0; font-weight: 700; color: var(--accent); }
 .value .value-total td:nth-child(2) { font-family: var(--varsity); font-weight: 400; font-size: 1.1rem; color: var(--accent); }
+
+/* Savings as a drop-down */
+details.value { padding: 0; }
+details.value > summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; padding: 0.75rem 1rem; margin: 0; }
+details.value > summary::-webkit-details-marker { display: none; }
+details.value > summary span { font-family: var(--body); font-weight: 700; text-transform: none; letter-spacing: 0; color: var(--plum); font-size: 0.85rem; }
+details.value > summary::after { content: "+"; font-family: var(--body); font-size: 1.3rem; line-height: 1; color: var(--accent); }
+details.value[open] > summary::after { content: "–"; }
+details.value > :not(summary) { margin-left: 1rem; margin-right: 1rem; }
+details.value > table { width: calc(100% - 2rem); }
+details.value > .value-fine { margin-bottom: 0.8rem; }
+details.value > summary span { margin-left: auto; white-space: nowrap; }
