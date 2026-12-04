@@ -12,14 +12,13 @@ const SQUARE_LINKS = {
   social:   "https://checkout.square.site/merchant/MLEHAQ35EVVGC/checkout/YQUORTHQHQFIEVFCZKCFMBVR",
   recipe:   "https://square.link/REPLACE-WITH-RECIPE-CLUB-LINK",
   beans:    "https://square.link/REPLACE-WITH-RECIPE-PLUS-BEANS-LINK",
-  workspace:"https://square.link/REPLACE-WITH-SOCIAL-PLUS-WORKSPACE-LINK", // $49/month plan
 };
 const WAITLIST_ENDPOINT = "https://formspree.io/f/xzegpagy";
 
 // FOUNDING SPOTS COUNTER (home page)
 // Change SPOTS_TAKEN to the number of founding members who have signed up.
 const SPOTS_TOTAL = 50;
-const SPOTS_TAKEN = 0;
+const SPOTS_TAKEN = 14;
 
 // Founding spots counter
 (function () {
@@ -32,10 +31,7 @@ const SPOTS_TAKEN = 0;
   box.querySelector(".spots-bar").setAttribute("aria-valuenow", taken);
   const note = box.querySelector("[data-spots-note]");
   const btn = document.querySelector("[data-spots-btn]");
-  if (taken === 0) {
-    box.classList.add("is-open");
-    box.querySelector(".spots-head").innerHTML = "<span class=\"spots-live\">Now open</span><span><strong>Only 50</strong> spots</span>";
-  } else if (left === 0) {
+  if (left === 0) {
     box.classList.add("is-full");
     box.querySelector(".spots-head").innerHTML = "<span class=\"spots-live\">Founding spots</span><span><strong>Sold out</strong></span>";
     note.textContent = "All 50 founding spots are taken. Get on the list for the second drop.";
@@ -48,10 +44,7 @@ const SPOTS_TAKEN = 0;
 // Point every Join button at the right Square plan
 document.querySelectorAll("[data-square]").forEach((a) => {
   const url = SQUARE_LINKS[a.dataset.square];
-  if (!url || url.includes("REPLACE")) {
-    if (a.hasAttribute("data-hide-until-linked")) a.hidden = true;
-    return;
-  }
+  if (!url) return;
   a.href = url;
   a.target = "_blank";
   a.rel = "noopener";
