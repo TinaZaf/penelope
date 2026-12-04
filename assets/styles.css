@@ -485,3 +485,16 @@ select { appearance: none; background-image: linear-gradient(45deg, transparent 
 .club-details ul { padding-left: 1.1rem; margin: 0.8rem 0 0; font-size: 0.85rem; line-height: 1.45; }
 .club-details li { margin-bottom: 0.45rem; }
 .club-section .wrap > h2 { margin-bottom: 1rem; }
+
+/* ---------- Founding spots counter ---------- */
+.spots { background: var(--white); color: var(--plum); border: 2px solid var(--plum); border-radius: 18px; box-shadow: 4px 4px 0 var(--plum); max-width: 420px; margin: 1.2rem auto 1.4rem; padding: 0.9rem 1rem 0.8rem; text-align: left; }
+.spots-head { display: flex; justify-content: space-between; align-items: baseline; font-family: var(--varsity); text-transform: uppercase; letter-spacing: 0.06em; font-size: 0.85rem; }
+.spots-head strong { font-size: 1.6rem; color: var(--coral); font-weight: 400; }
+.spots-live { display: inline-flex; align-items: center; gap: 0.4rem; }
+.spots-live::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: var(--coral); animation: spots-pulse 1.6s ease-in-out infinite; }
+@keyframes spots-pulse { 50% { opacity: 0.25; } }
+@media (prefers-reduced-motion: reduce) { .spots-live::before { animation: none; } }
+.spots-bar { height: 12px; background: var(--coral-soft); border-radius: 999px; overflow: hidden; margin: 0.5rem 0 0.55rem; }
+.spots-bar span { display: block; height: 100%; width: 3%; background: var(--plum); border-radius: 999px; transition: width 0.8s ease; }
+.spots-note { margin: 0; font-size: 0.8rem; line-height: 1.35; opacity: 0.8; }
+.spots.is-full .spots-bar span { background: var(--coral); }
