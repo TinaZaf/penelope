@@ -539,3 +539,5 @@ details.value > summary span { margin-left: auto; white-space: nowrap; }
 .spots.is-open .spots-bar { display: none; }
 .spots.is-open .spots-head { margin-bottom: 0.4rem; }
 .spots-head > span { white-space: nowrap; }
+.drop-banner .spots-head { justify-content: center; font-size: 1rem; }
+.drop-banner .spots-note { text-align: center; margin-top: 0.3rem; }
