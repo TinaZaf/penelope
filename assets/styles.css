@@ -516,3 +516,7 @@ select { appearance: none; background-image: linear-gradient(45deg, transparent 
 .value-ahead { margin-top: 0.6rem; background: var(--plum); color: var(--white); border-radius: 12px; padding: 0.55rem 0.8rem; text-align: center; font-size: 0.92rem; }
 .value-ahead strong { color: var(--accent); font-family: var(--varsity); font-weight: 400; font-size: 1.1rem; }
 .value-fine { margin: 0.6rem 0 0; font-size: 0.7rem; line-height: 1.4; opacity: 0.7; }
+.value td:nth-child(2), .value td:nth-child(3) { text-align: right; white-space: nowrap; padding-left: 0.6rem; font-weight: 700; }
+.value .value-cols td { font-family: var(--varsity); font-weight: 400; font-size: 0.66rem; letter-spacing: 0.06em; text-transform: uppercase; opacity: 0.75; border-bottom: 2px solid var(--coral-soft); }
+.value .value-net td { border-bottom: 0; font-weight: 700; color: var(--accent); }
+.value .value-total td:nth-child(2) { font-family: var(--varsity); font-weight: 400; font-size: 1.1rem; color: var(--accent); }
