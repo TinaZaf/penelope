@@ -532,3 +532,6 @@ details.value > :not(summary) { margin-left: 1rem; margin-right: 1rem; }
 details.value > table { width: calc(100% - 2rem); }
 details.value > .value-fine { margin-bottom: 0.8rem; }
 details.value > summary span { margin-left: auto; white-space: nowrap; }
+
+.after-checkout { margin-top: 0.9rem; background: var(--coral-soft); border-radius: 12px; padding: 0.6rem 0.8rem; font-size: 0.85rem; line-height: 1.4; text-align: left; }
+.after-checkout strong { color: var(--plum); }
