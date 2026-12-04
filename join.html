@@ -27,7 +27,6 @@
           <li><a href="index.html">Home</a></li>
           <li><a href="membership.html">Membership</a></li>
           <li><a href="venues.html">Our Venues</a></li>
-          <li><a href="founders.html">Founders Club</a></li>
           <li><a href="join.html" aria-current="page">Join</a></li>
       </ul>
     </nav>
@@ -43,7 +42,7 @@
     <section>
       <div class="wrap join-box">
         <h2>Ready? Let's go.</h2>
-        <p>Pick your club. Sign up securely through Square.</p>
+        <p>The Social Club is open now. Sign up securely through Square.</p>
 
         <div class="join-option">
           <span class="eyebrow">Social Club · Sydney</span>
@@ -51,34 +50,30 @@
           <a class="btn btn-block" data-square="social" href="#">Join the Social Club</a>
         </div>
 
-        <div class="join-option join-business">
-          <span class="eyebrow">Founders Club · By application</span>
-          <p><strong>$249/month</strong>, limited to 25 founding members. Media access, a launchpad in our venues and a room full of peers.</p>
-          <a class="btn btn-block btn-white" href="founders.html#apply">Apply for membership</a>
-        </div>
 
-        <div class="join-option">
-          <span class="eyebrow">Recipe Club · Anywhere</span>
-          <p><strong>$9/month</strong>, digital. Monthly cold foam recipes and how-to videos.<br>
-          Or <strong>$39/month</strong> with a bag of Penelope beans posted every month (Australia-wide).</p>
-          <a class="btn btn-block btn-plum" data-square="recipe" href="#">Join the Recipe Club</a>
-          <a class="btn btn-block btn-white" style="margin-top:0.8rem" data-square="beans" href="#">Join with beans</a>
-        </div>
 
         <div class="divider">or</div>
 
         <div id="waitlist">
-          <h2>Join the waitlist</h2>
-          <p>Not quite ready, or spots full? Leave your email and we'll let you know first.</p>
+          <h2>Get first access</h2>
+          <p>Recipe Club and Founders Club are coming soon, and Penelope Summer Beauty is on the way. Leave your email and we'll let you know first.</p>
           <form id="waitlist-form" class="signup-form">
             <input type="hidden" name="list" value="Waitlist">
             <div class="form-row">
               <label for="wl-name">First name</label>
               <input id="wl-name" name="name" type="text" autocomplete="given-name">
+              <label for="wl-interest">I'm interested in</label>
+              <select id="wl-interest" name="interest">
+                <option>Recipe Club</option>
+                <option>Recipe Club + Beans</option>
+                <option>Founders Club</option>
+                <option>Penelope Summer Beauty</option>
+                <option>Social Club (not ready yet)</option>
+              </select>
               <label for="wl-email">Email</label>
               <input id="wl-email" name="email" type="email" autocomplete="email" required placeholder="you@email.com">
               <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
-              <button class="btn btn-plum btn-block" type="submit">Add me to the list</button>
+              <button class="btn btn-plum btn-block" type="submit">Get first access</button>
             </div>
             <p class="form-status" role="status" aria-live="polite"></p>
           </form>
@@ -89,7 +84,7 @@
   <footer class="site-footer">
     <div class="wrap">
       <img class="footer-logo" src="assets/logo-white.png" alt="Penelope Summer" width="715" height="249">
-      <nav><a href="index.html">Home</a><a href="membership.html">Membership</a><a href="venues.html">Venues</a><a href="founders.html">Founders</a><a href="join.html">Join</a></nav>
+      <nav><a href="index.html">Home</a><a href="membership.html">Membership</a><a href="venues.html">Venues</a><a href="join.html">Join</a></nav>
       <p>&copy; <span data-year></span> Penelope Bakery &amp; Roastery · Sydney</p>
     </div>
   </footer>

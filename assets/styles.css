@@ -437,3 +437,8 @@ select { appearance: none; background-image: linear-gradient(45deg, transparent 
 .perk-feature { background: var(--plum); color: var(--white); }
 .perk-feature h3 { color: var(--white); }
 @media (min-width: 640px) { .perk-feature { grid-column: 1 / -1; } }
+
+/* Launch: single club + coming soon */
+.tiers-single, .tier-social { max-width: 560px; margin: 0 auto; }
+.soon-grid { text-align: left; margin-top: 1.4rem; }
+.soon-card { box-shadow: 6px 6px 0 var(--plum); border-style: dashed; }
