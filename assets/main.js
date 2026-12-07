@@ -18,7 +18,7 @@ const WAITLIST_ENDPOINT = "https://formspree.io/f/xzegpagy";
 // WHATSAPP CHAT BUTTON
 // Your WhatsApp number in international format, digits only (e.g. 61412345678 for 0412 345 678).
 // Leave empty to hide the chat button.
-const WHATSAPP_NUMBER = "";
+const WHATSAPP_NUMBER = "61421005676";
 const WHATSAPP_MESSAGE = "Hi Penelope! I have a question about the Summer Club.";
 
 // FOUNDING SPOTS COUNTER (home page)
