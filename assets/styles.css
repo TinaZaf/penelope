@@ -547,3 +547,15 @@ details.value > summary span { margin-left: auto; white-space: nowrap; }
 .wa-chat svg { width: 24px; height: 24px; color: #fff; }
 .wa-chat:hover { background: var(--plum-deep); }
 @media print { .wa-chat { display: none; } }
+
+/* ---------- Home: black background ---------- */
+.home .hero { background: #000; }
+.home .hero .tagline { color: var(--accent); }
+.home .spots { box-shadow: 4px 4px 0 var(--accent); }
+.home .hero .btn-plum { box-shadow: 4px 4px 0 var(--accent); }
+.home-dark main > section:not(.hero):not(.beauty) { background: #000; color: var(--white); }
+.home-dark main > section:not(.hero):not(.beauty) h2 { color: var(--white); }
+.home-dark main > section:not(.hero):not(.beauty) .eyebrow { color: var(--white); border-color: var(--white); }
+.home-dark main > section:not(.hero):not(.beauty) .fine a { color: var(--white); }
+.home-dark .club-card { box-shadow: 6px 6px 0 var(--accent); }
+.home-dark .recipe input[type="email"] { border-color: var(--white); }
